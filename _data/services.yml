@@ -2,10 +2,10 @@
 # items: full names kept for reference / CV
 # Conference roles and years follow the shared CV.
 - title: Program Committee
-  abbrs: "USENIX Security (2027), SIGMOD (2027), VLDB (2027), NeurIPS (2026), ICLR (2025-2027), AISTATS (2025-2026), KDD (2027), WWW (2026-2027), AAAI (2023-2027), AsiaCCS (2027), CODASPY (2026-2027), SIGIR (2023-2026), WSDM (2026), CIKM (2024-2026), IJCNN (2026-2027), TRL Workshop (2024-2025), SIGIR-AP (2023-2024)"
+  abbrs: "USENIX Security (2027), SIGMOD (2027-2028), VLDB (2027), NeurIPS (2026), ICLR (2025-2027), AISTATS (2025-2026), KDD (2027), WWW (2026-2027), AAAI (2023-2027), AsiaCCS (2027), CODASPY (2026-2027), SIGIR (2023-2026), WSDM (2026), CIKM (2024-2026), IJCNN (2026-2027), TRL Workshop (2024-2025), SIGIR-AP (2023-2024)"
   items:
     - "USENIX Security Symposium (USENIX Security): 2027"
-    - "ACM SIGMOD International Conference on Management of Data (SIGMOD): 2027"
+    - "ACM SIGMOD International Conference on Management of Data (SIGMOD): 2027, 2028"
     - "International Conference on Very Large Data Bases (VLDB): 2027"
     - "Neural Information Processing Systems (NeurIPS): 2026"
     - "International Conference on Learning Representations (ICLR): 2025, 2026, 2027"
